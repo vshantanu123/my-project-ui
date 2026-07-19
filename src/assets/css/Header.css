@@ -1,0 +1,107 @@
+/* ── Header shell ─────────────────────────────────────── */
+.app-header {
+    background: #ffffff;
+    border-bottom: 2px solid #e9ecef;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* ── Brand ────────────────────────────────────────────── */
+.app-brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.app-brand:hover {
+    opacity: 0.8;
+    color: #1a1a2e;
+}
+
+.brand-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    flex-shrink: 0;
+}
+
+/* ── Nav links ────────────────────────────────────────── */
+.app-nav-link {
+    position: relative;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #495057;
+    padding: 0.45rem 0.9rem !important;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.app-nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 60%;
+    height: 2px;
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    border-radius: 2px;
+    transition: transform 0.25s ease;
+}
+
+.app-nav-link:hover {
+    color: #6366f1;
+    background-color: #f0f0ff;
+}
+
+.app-nav-link:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+.app-nav-link.active {
+    color: #6366f1;
+    background-color: #ede9fe;
+    font-weight: 600;
+}
+
+.app-nav-link.active::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* ── Mobile toggler ───────────────────────────────────── */
+.navbar-toggler {
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* ── Responsive collapse spacing ─────────────────────── */
+@media (max-width: 767px) {
+    .app-nav-link {
+        padding: 0.6rem 1rem !important;
+        border-radius: 8px;
+    }
+
+    .app-nav-link::after {
+        display: none;
+    }
+
+    .navbar-nav {
+        padding: 0.5rem 0;
+        gap: 2px !important;
+    }
+}
