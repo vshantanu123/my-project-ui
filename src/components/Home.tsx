@@ -148,7 +148,7 @@ function Home() {
                                 </button>
 
                             </div>
-                            {/*{messages.length > 0 && !loading &&*/}
+                            {messages.length > 0 && !loading &&
                             <div className="card-footer-row">
                                 <button className="btn btn-danger"
                                         onClick={() => handleClearChat()}
@@ -156,7 +156,7 @@ function Home() {
                                     Clear Chat
                                 </button>
                             </div>
-                            {/*}*/}
+                            }
                         </div>
                     </div>
                 </section>
