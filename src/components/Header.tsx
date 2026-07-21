@@ -8,7 +8,7 @@ function Header() {
                 <div className="container">
                     <a className="navbar-brand app-brand" href="/">
                         <span className="brand-dot"/>
-                        Project Submission
+                        Capstone Project-Illinois Institute of Technology, Edureka.co
                     </a>
 
                     <button
@@ -33,7 +33,7 @@ function Header() {
                                         `nav-link app-nav-link${isActive ? ' active' : ''}`
                                     }
                                 >
-                                    Home
+                                    Q&A Chat
                                 </NavLink>
                             </li>
                             <li className="nav-item">
@@ -44,16 +44,6 @@ function Header() {
                                     }
                                 >
                                     Ingestion
-                                </NavLink>
-                            </li>
-                            <li className="nav-item">
-                                <NavLink
-                                    to="/about"
-                                    className={({isActive}) =>
-                                        `nav-link app-nav-link${isActive ? ' active' : ''}`
-                                    }
-                                >
-                                    About
                                 </NavLink>
                             </li>
                         </ul>

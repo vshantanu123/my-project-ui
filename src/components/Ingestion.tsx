@@ -35,14 +35,14 @@ function Ingestion() {
             <div className="row justify-content-center">
                 <div className="col-md-6">
                     <div className="card shadow">
-                        <div className="card-header bg-primary text-white">
+                        <div className="card-header bg-success text-white">
                             <h3 className="card-title mb-0">File Ingestion</h3>
                         </div>
                         <div className="card-body">
                             <form onSubmit={handleUpload}>
                                 <div className="mb-3">
                                     <label htmlFor="fileInput" className="form-label">
-                                        Choose only one file to upload (json, csv, pdf)
+                                        Choose Only One File To Upload
                                     </label>
                                     <input
                                         className="form-control"
@@ -51,11 +51,11 @@ function Ingestion() {
                                         onChange={handleFileChange}
                                     />
                                 </div>
-                                <div className="d-grid">
+                                <div className="d-grid container-sm col-sm-3">
                                     <button
-                                        className="btn btn-primary"
+                                        className="btn btn-danger"
                                         type="submit"
-                                        disabled={!selectedFile && uploading}
+                                        disabled={!selectedFile || uploading}
                                     >
                                         Upload
                                     </button>
@@ -72,7 +72,7 @@ function Ingestion() {
                             )}
                         </div>
                         <div className="card-footer text-muted">
-                            Supported formats: PDF, CSV, JSON
+                            Supported formats: PDF, JSON
                         </div>
                     </div>
                 </div>

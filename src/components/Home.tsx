@@ -1,8 +1,6 @@
 import {useRef, useState} from 'react'
 import '../assets/css/home.css'
 import {askService} from "../services/ask-service.ts";
-// import ReactMarkdown from 'react-markdown';
-// import remarkGfm from "remark-gfm";
 
 interface Message {
     id: string;
@@ -99,7 +97,7 @@ function Home() {
                         {message.role === "system" &&
                             <div key={message.id} className="response-content container-md">
                                 {loading &&
-                                    <div  className="spinner-grow spinner-grow-sm text-primary" role="status">
+                                    <div className="spinner-grow spinner-grow-sm text-primary" role="status">
                                         <span className="visually-hidden">Loading...</span>
                                     </div>
                                 }
@@ -133,7 +131,7 @@ function Home() {
                             <span className="char-count">{userInput.length} chars</span>
                         </div>
 
-                        <div className="card-footer-row">
+                        <div className="card-footer-row  col-4">
                             <div>
                                 <button
                                     className="btn-ask"
@@ -146,18 +144,19 @@ function Home() {
                                         <line x1="22" y1="2" x2="11" y2="13"/>
                                         <polygon points="22 2 15 22 11 13 2 9 22 2"/>
                                     </svg>
-                                    Ask
+                                    Submit
+                                </button>
+
+                            </div>
+                            {/*{messages.length > 0 && !loading &&*/}
+                            <div className="card-footer-row">
+                                <button className="btn btn-danger"
+                                        onClick={() => handleClearChat()}
+                                >
+                                    Clear Chat
                                 </button>
                             </div>
-                            {messages.length > 0 && !loading &&
-                                <div className="card-footer-row">
-                                    <button className="btn btn-danger"
-                                            onClick={() => handleClearChat()}
-                                    >
-                                        Clear Chat
-                                    </button>
-                                </div>
-                            }
+                            {/*}*/}
                         </div>
                     </div>
                 </section>
